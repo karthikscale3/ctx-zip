@@ -17,7 +17,7 @@ export {
   SANDBOX_SYSTEM_PROMPT,
   SandboxManager,
   VercelSandboxProvider,
-} from "./sandbox-code-generator/index";
+} from "./sandbox-code-generator/index.js";
 export type {
   E2BSandboxOptions,
   FileAdapter,
@@ -33,4 +33,4 @@ export type {
   SandboxProviderOptions,
   ToolCodeGenerationResult,
   VercelSandboxOptions,
-} from "./sandbox-code-generator/index";
+} from "./sandbox-code-generator/index.js";
