@@ -19,6 +19,7 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "test": "tsx tests/*.ts",
+    "test:package": "npm run build && node tests/package.mjs",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
